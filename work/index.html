@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Work · KOSINE</title>
+  <meta name="description" content="Marcos &quot;Kosine&quot; Palacios: selected records, broadcast and teaching, systems, film and company.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080808'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='600' fill='%23B79A5B' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    /* WORK: one page, read in ninety seconds. Page-specific styles only. */
+    .work-top { padding-block: var(--space-3); border-bottom: 1px solid var(--line); }
+    .work-top .header-inner { display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); min-height: 0; }
+
+    .work-wrap { max-width: 68rem; margin-inline: auto; padding-inline: var(--gutter); }
+
+    .work-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 19rem); gap: var(--space-5); align-items: end; padding-block: var(--space-5); }
+    .work-hero h1 {
+      font-family: var(--font-display); font-weight: 500; text-transform: uppercase;
+      font-size: clamp(2.5rem, 1.4rem + 4.6vw, 5rem); line-height: 0.95; letter-spacing: -0.01em;
+      margin-top: var(--space-2); overflow-wrap: break-word;
+    }
+    .work-hero h1 em { font-style: italic; text-transform: none; color: var(--gold); font-weight: 400; }
+    .work-hero .summary { margin-top: var(--space-3); max-width: 34rem; font-size: var(--text-lg); font-weight: 300; line-height: 1.5; color: var(--ivory); }
+    .work-hero .jump { margin-top: var(--space-3); }
+    .work-hero figure { margin: 0; }
+    .work-hero img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 45%; }
+
+    .block { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: var(--space-3) var(--space-4); padding-block: var(--space-4); border-top: 1px solid var(--line); }
+    .block-head h2 { font-family: var(--font-display); font-weight: 500; font-style: italic; font-size: var(--text-xl); line-height: 1.08; margin-top: .4rem; }
+    .block-body { max-width: 44rem; }
+    .block-body > p { color: var(--ivory-dim); line-height: 1.6; }
+    .block-body > p + p { margin-top: var(--space-2); }
+    .block-body > p.lead { color: var(--ivory); }
+
+    .rows { list-style: none; margin: 0; padding: 0; }
+    .rows > li { padding-block: 1rem; border-top: 1px solid var(--line); }
+    .rows > li:first-child { border-top: 0; padding-top: 0; }
+    .rows h3 { font-family: var(--font-display); font-weight: 500; font-size: var(--text-lg); line-height: 1.2; color: var(--ivory); }
+    .rows .meta { margin-top: .3rem; font-size: var(--text-sm); font-weight: 600; letter-spacing: .04em; color: var(--gold); }
+    .rows p.note { margin-top: .4rem; font-size: var(--text-sm); line-height: 1.6; color: var(--ivory-dim); }
+
+    .records > li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1.5rem; }
+    .records h3 { font-size: var(--text-xl); font-style: italic; font-weight: 400; }
+    .records .who { font-size: var(--text-sm); font-weight: 600; letter-spacing: var(--track-caps); text-transform: uppercase; color: var(--gold); }
+    .after-rows { margin-top: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--line); }
+
+    .contact-mail { font-family: var(--font-display); font-size: var(--text-xl); color: var(--ivory); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: .15rem; overflow-wrap: anywhere; }
+    .contact-mail:hover, .contact-mail:focus-visible { color: var(--gold); }
+
+    .work-end { margin-top: var(--space-4); padding-block: var(--space-3) var(--space-4); border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2); color: var(--ivory-dim); font-size: var(--text-xs); letter-spacing: .08em; }
+    .work-end a { color: inherit; text-decoration: none; }
+    .work-end a:hover { color: var(--ivory); }
+
+    @media (max-width: 760px) {
+      .work-hero { grid-template-columns: 1fr; gap: var(--space-4); padding-block: var(--space-4); }
+      .work-hero figure { max-width: 16rem; }
+      .block { grid-template-columns: 1fr; gap: var(--space-2); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="work-top">
+    <div class="container header-inner">
+      <a class="brand" href="../">KOSINE<span>.</span></a>
+      <a class="text-link" href="../">Back to the Site <span class="arrow" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="work-wrap">
+
+    <div class="work-hero">
+      <div>
+        <p class="eyebrow">Work · Inglewood, California</p>
+        <h1>Marcos <em>&ldquo;Kosine&rdquo;</em> Palacios</h1>
+        <p class="summary">Music and education executive with twenty years across records, broadcast, teaching and company ownership. Grammy-nominated, multi-platinum producer and songwriter.</p>
+        <p class="jump"><a class="text-link" href="#contact">Contact <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
+      </div>
+      <figure>
+        <img src="../assets/hero-2026-portrait.jpg" alt="Kosine at the keys, eyes closed, in a warm studio" width="1200" height="1500">
+      </figure>
+    </div>
+
+    <section class="block" aria-labelledby="records">
+      <div class="block-head">
+        <p class="eyebrow">Da Internz · 2009 to 2015</p>
+        <h2 id="records">Selected records</h2>
+      </div>
+      <div class="block-body">
+        <ul class="rows records">
+          <li><h3>&ldquo;Birthday Cake&rdquo;</h3><span class="who">Rihanna</span></li>
+          <li><h3>&ldquo;Anaconda&rdquo;</h3><span class="who">Nicki Minaj</span></li>
+          <li><h3>&ldquo;Dance (A$$)&rdquo;</h3><span class="who">Big Sean</span></li>
+        </ul>
+        <div class="block-body after-rows">
+          <p class="lead">Co-Founder, Producer and Songwriter, Da Internz. Delivered finished records to major labels on release deadlines, coordinating artists, A&amp;R, publishers, lawyers and engineers.</p>
+          <p>Also records for Nas, John Legend, Justin Bieber and Usher. Grammy-nominated; multi-platinum; two ASCAP Pop Music Awards (2013).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="broadcast">
+      <div class="block-head">
+        <p class="eyebrow">On air · In the classroom</p>
+        <h2 id="broadcast">Broadcast and teaching</h2>
+      </div>
+      <div class="block-body">
+        <ul class="rows">
+          <li>
+            <h3>Apple Music</h3>
+            <p class="meta">On-Air Host, Editorial and Voiceover · 2016 to 2024</p>
+            <p class="note">Hosted music programming on Apple's global radio station, broadcast in more than 100 countries. Selected and sequenced music, wrote and voiced editorial, and worked with artists, labels and managers to Apple's broadcast standards.</p>
+          </li>
+          <li>
+            <h3>Columbia College Chicago</h3>
+            <p class="meta">Adjunct Faculty, Music Production · 2006 to 2008<br>Alumni Artist in Residence · 2016</p>
+            <p class="note">Joined the faculty at 23. Created the course &ldquo;Hip-Hop Beat Making&rdquo; and taught &ldquo;Producing Recorded Music III&rdquo;.</p>
+          </li>
+          <li>
+            <h3>The weekly live class</h3>
+            <p class="meta">Internz University · Weekly</p>
+            <p class="note">Designs and teaches a live weekly online class for music creators.</p>
+          </li>
+          <li>
+            <h3>TEDxColumbiaCollegeChicago talk, &ldquo;How To Rewrite Your Life&rdquo;</h3>
+            <p class="meta">2016</p>
+          </li>
+          <li>
+            <h3>Commencement address, Columbia College Chicago</h3>
+            <p class="meta">2025</p>
+            <p class="note">Honorary Doctor of Arts, Columbia College Chicago, 2025.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="built">
+      <div class="block-head">
+        <p class="eyebrow">Kosine Enterprises · 2025 to present</p>
+        <h2 id="built">Built with AI coding tools</h2>
+      </div>
+      <div class="block-body">
+        <p class="lead">Designed and built the company's operating system with AI coding tools (Python, Next.js, TypeScript, SQLite). It keeps a music company's money, rights and recordings in one place where they can be searched and checked.</p>
+        <ul class="rows" style="margin-top: var(--space-3);">
+          <li>
+            <h3>Royalty ledger</h3>
+            <p class="meta">More than 30,000 statement lines</p>
+            <p class="note">Reads royalty statements into one ledger, line by line, so what each song earned can be looked up by song and by source.</p>
+          </li>
+          <li>
+            <h3>Rights and registration database</h3>
+            <p class="meta">105 songs</p>
+            <p class="note">Holds the rights and registration record for each song. Reconciled 58 registrations at The MLC against his own catalog and found duplicate works with conflicting shares.</p>
+          </li>
+          <li>
+            <h3>Recording session index</h3>
+            <p class="meta">2,484 sessions</p>
+            <p class="note">An index of every recording session, so a session can be found without opening drives by hand.</p>
+          </li>
+          <li>
+            <h3>Quality controls</h3>
+            <p class="note">Every outgoing report is scanned for unsupported claims before it ships.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="film">
+      <div class="block-head">
+        <p class="eyebrow">Feature film · 2026</p>
+        <h2 id="film">Film</h2>
+      </div>
+      <div class="block-body">
+        <ul class="rows">
+          <li>
+            <h3>Fried Catfish</h3>
+            <p class="meta">Music Supervisor · 2026</p>
+            <p class="note">Identified rights holders and cleared 12 songs; agreed splits; delivered cleared cues to post-production and a cue sheet of 12 cues and 31 writer lines.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="company">
+      <div class="block-head">
+        <p class="eyebrow">Los Angeles and Chicago</p>
+        <h2 id="company">Company</h2>
+      </div>
+      <div class="block-body">
+        <ul class="rows">
+          <li>
+            <h3>Internz University LLC</h3>
+            <p class="meta">Founder and Chief Executive · 2015 to present</p>
+            <p class="note">An entertainment and education company with four lines of business: a record label, music publishing and licensing, education programs, and content.</p>
+            <p class="note">Negotiated and manages a distribution agreement with ADA, Warner Music Group's distributor (executed 2025), for the company's label, Gourmet Ratchet Records, on a one-release-a-month calendar.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="contact" aria-labelledby="contact-h">
+      <div class="block-head">
+        <p class="eyebrow">Direct</p>
+        <h2 id="contact-h">Contact</h2>
+      </div>
+      <div class="block-body">
+        <a class="contact-mail" href="mailto:info@kosine.co">info@kosine.co</a>
+        <p class="jump"><a class="text-link" href="Marcos-Palacios_Resume.pdf">R&eacute;sum&eacute; (PDF) <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </section>
+
+    <footer class="work-end">
+      <p>&copy; 2026 Kosine. All rights reserved.</p>
+      <p><a href="../">kosine.co</a></p>
+    </footer>
+
+  </main>
+</body>
+</html>
