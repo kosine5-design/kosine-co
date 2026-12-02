@@ -10,36 +10,40 @@
 <meta property="og:description" content="The national anthem on solo alto saxophone. Bulls, Cubs, White Sox, Chicago Fire.">
 <meta property="og:image" content="https://www.kosine.co/anthem/poster.jpg">
 <meta property="og:type" content="video.other">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#D9D2C3;color:#141414;font-family:"American Typewriter","Courier New",Courier,serif;padding:28px 16px 60px}
-.card{max-width:980px;margin:0 auto;background:#FBF8F0;box-shadow:0 14px 34px rgba(0,0,0,.22);padding:34px 34px 30px;border-top:5px solid #E0483A}
-.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:26px}
-.top img{height:30px}
-.top span{font-size:14px;letter-spacing:2px;color:#E0483A;text-transform:uppercase}
-h1{font-size:clamp(40px,8vw,88px);line-height:1.02;font-weight:700;margin-bottom:10px}
-.sub{font-size:clamp(17px,2.4vw,22px);line-height:1.45;color:#1F3C88;margin-bottom:26px;max-width:720px}
-video{width:100%;display:block;background:#000;border-radius:4px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
-h2{font-size:15px;letter-spacing:3px;text-transform:uppercase;color:#E0483A;margin-bottom:12px;font-weight:400}
+body{background:#080808;color:#F2EDE3;font-family:Inter,Helvetica,Arial,sans-serif;font-weight:300;padding:0 20px 80px}
+.card{max-width:1040px;margin:0 auto;padding:44px 0 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:64px}
+.top img{height:26px;filter:invert(1)}
+.top span{font-size:12px;letter-spacing:5px;color:#8E8778;text-transform:uppercase}
+h1{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(46px,9vw,112px);line-height:.98;letter-spacing:-1.5px;margin-bottom:22px}
+h1 em{font-style:italic;color:#C9A227}
+.sub{font-size:clamp(17px,2.2vw,21px);line-height:1.55;color:#B9B2A4;margin-bottom:44px;max-width:640px}
+video{width:100%;display:block;background:#000;border-radius:2px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px}
+h2{font-size:12px;letter-spacing:5px;text-transform:uppercase;color:#8E8778;margin-bottom:18px;font-weight:400}
 ul{list-style:none}
-li{font-size:18px;line-height:1.3;padding:9px 0;border-bottom:2px solid #9FC3E6;display:flex;justify-content:space-between;gap:12px}
-li span{color:#555;font-size:15px;white-space:nowrap}
-p{font-size:18px;line-height:1.5}
-.book{margin-top:34px;padding-top:26px;border-top:5px solid #141414;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
-.book a{font-size:clamp(26px,5vw,46px);font-weight:700;color:#141414;text-decoration:none;border-bottom:4px solid #E0483A}
-.book small{display:block;font-size:15px;color:#555;margin-top:10px;max-width:420px;line-height:1.4}
-.marks{display:flex;align-items:center;gap:22px}
-.marks img{height:40px}
-.marks span{background:#111;border-radius:8px;padding:7px 11px;display:flex}
-.marks span img{height:34px}
-@media(max-width:720px){.row{grid-template-columns:1fr}.card{padding:22px 18px}.top img{height:22px}}
+li{font-family:Fraunces,Georgia,serif;font-size:24px;line-height:1.2;padding:14px 0;border-bottom:1px solid #26231E;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+li span{font-family:Inter,sans-serif;color:#8E8778;font-size:13px;letter-spacing:1px;white-space:nowrap}
+p{font-size:17px;line-height:1.7;color:#CFC8BA}
+p+p{margin-top:14px}
+.book{margin-top:72px;padding-top:40px;border-top:1px solid #26231E;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px}
+.book a{font-family:Fraunces,Georgia,serif;font-size:clamp(30px,5.6vw,58px);color:#F2EDE3;text-decoration:none;border-bottom:1px solid #C9A227;padding-bottom:4px}
+.book small{display:block;font-size:14px;color:#8E8778;margin-top:16px;max-width:420px;line-height:1.5}
+.marks{display:flex;align-items:center;gap:26px;opacity:.9}
+.marks img{height:36px;filter:invert(1)}
+.marks span{display:flex}
+.marks span img{height:40px;filter:none}
+@media(max-width:720px){.row{grid-template-columns:1fr;gap:40px}.top{margin-bottom:40px}}
 </style>
 </head>
 <body>
 <div class="card">
   <div class="top"><img src="kosine.png" alt="Kosine"><span>The anthem</span></div>
-  <h1>Kosine plays<br>the anthem.</h1>
+  <h1>Kosine plays<br><em>the anthem.</em></h1>
   <p class="sub">The Star-Spangled Banner on solo alto saxophone. Played straight, about ninety seconds, to your clock.</p>
   <video controls playsinline preload="metadata" poster="poster.jpg">
     <source src="kosine-anthem-reel.mp4" type="video/mp4">
@@ -48,15 +52,15 @@ p{font-size:18px;line-height:1.5}
     <div>
       <h2>Anthems played</h2>
       <ul>
-        <li>Chicago Bulls <span>United Center · 2021, 2022</span></li>
-        <li>Chicago Fire FC <span>Soldier Field · 2021</span></li>
-        <li>Chicago White Sox <span>Rate Field · 2023</span></li>
-        <li>Chicago Cubs <span>Wrigley Field · 2023</span></li>
+        <li>Chicago Bulls <span>United Center</span></li>
+        <li>Chicago Fire FC <span>Soldier Field</span></li>
+        <li>Chicago White Sox <span>Rate Field</span></li>
+        <li>Chicago Cubs <span>Wrigley Field</span></li>
       </ul>
     </div>
     <div>
       <h2>Who he is</h2>
-      <p>Saxophonist and Grammy-nominated, multi-platinum producer. From Chicago, based in Inglewood, California. Half of Da Internz. Also available for halftime and pregame sets, draft and watch parties, and private and corporate celebrations.</p>
+      <p>Saxophonist and Grammy-nominated, multi-platinum producer. From Chicago, based in Inglewood, California. Half of Da Internz. The alto he plays was handed to him by his mentor, saxophonist Mike Phillips.</p><p>Also available for halftime and pregame sets, draft and watch parties, and private and corporate celebrations.</p>
     </div>
   </div>
   <div class="book">
