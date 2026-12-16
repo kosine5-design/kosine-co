@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Passport · Every Effin Penny</title>
+<meta name="description" content="Get your passport stamped. Every music country owes you a check. Every place your songs should be paying you, with the door to register at each one.">
+<meta property="og:title" content="Get your passport stamped.">
+<meta property="og:description" content="Every music country owes you a check. How many stamps do you have?">
+<meta property="og:image" content="https://www.kosine.co/passport/brand/efp-penny-record.png">
+<meta property="og:url" content="https://www.kosine.co/passport">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Anton&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f0df;--paper-2:#efe6cc;--navy:#1d2a4a;--navy-dim:rgba(29,42,74,.62);--red:#d2321f;--rule:rgba(29,42,74,.25)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--navy);font-family:'Space Mono',ui-monospace,monospace;font-size:15px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 22px 80px}
+.cover{border:2px solid var(--navy);border-radius:14px;padding:44px 32px;text-align:center;position:relative;background:var(--paper-2)}
+.cover .seal{width:150px;height:auto;display:block;margin:0 auto 14px;filter:drop-shadow(0 6px 10px rgba(74,34,8,.35))}
+.cover .issuer{font-size:12px;letter-spacing:4px;text-transform:uppercase}
+.cover h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(44px,8vw,96px);line-height:.95;margin:18px 0 14px;letter-spacing:1px}
+.cover .sub{font-size:clamp(16px,2.2vw,22px);font-weight:700}
+.cover .how{max-width:56ch;margin:22px auto 0;color:var(--navy-dim);font-size:14px}
+.tally{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:28px;flex-wrap:wrap}
+.tally .count{font-family:Anton,sans-serif;font-size:40px;line-height:1}
+.tally .bar{width:min(320px,70vw);height:10px;border:2px solid var(--navy);border-radius:6px;overflow:hidden}
+.tally .bar i{display:block;height:100%;width:0;background:var(--red);transition:width .4s}
+.region{margin-top:56px}
+.region h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:30px;letter-spacing:1px;border-bottom:2px solid var(--navy);padding-bottom:8px}
+.region .lede{color:var(--navy-dim);font-size:13px;margin:8px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.country{border:1px solid var(--rule);border-radius:12px;padding:20px 18px;display:flex;flex-direction:column;gap:12px;background:var(--paper)}
+.stamp{width:112px;height:112px;border:2px dashed var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;margin:0 auto;padding:22px;transition:transform .2s}
+.stamp img{width:100%;height:100%;object-fit:contain;border-radius:8px;filter:grayscale(1);opacity:.55;transition:all .25s}
+.stamp .word{font-family:Anton,sans-serif;font-size:20px;text-align:center;line-height:1;color:var(--navy-dim)}
+.stamp .ink{position:absolute;font-family:Anton,sans-serif;font-size:17px;letter-spacing:1px;color:var(--red);border:3px solid var(--red);border-radius:4px;padding:1px 7px;transform:rotate(-16deg) scale(1.6);opacity:0;background:rgba(246,240,223,.78);transition:all .22s cubic-bezier(.2,1.6,.4,1)}
+.country.on .stamp{border-style:solid;border-color:var(--red)}
+.country.on .stamp img{filter:none;opacity:1}
+.country.on .stamp .word{color:var(--navy)}
+.country.on .stamp .ink{opacity:1;transform:rotate(-16deg) scale(1)}
+.country h3{font-size:16px;font-weight:700;text-align:center}
+.country .pays{font-size:13px;color:var(--navy-dim);flex:1}
+.country .flag{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--red);text-align:center}
+.actions{display:flex;gap:8px}
+.actions a,.actions button{flex:1;font:inherit;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-align:center;text-decoration:none;padding:10px 6px;border-radius:8px;border:2px solid var(--navy);cursor:pointer;background:transparent;color:var(--navy)}
+.actions a{background:var(--navy);color:var(--paper)}
+.country.on .actions button{background:var(--red);border-color:var(--red);color:var(--paper)}
+.cta{margin-top:70px;border:2px solid var(--navy);border-radius:14px;padding:36px 28px;text-align:center;background:var(--navy);color:var(--paper)}
+.cta h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,5vw,52px);line-height:1}
+.cta p{max-width:52ch;margin:14px auto 22px;opacity:.8}
+.cta .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta a{text-decoration:none;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:13px;padding:14px 20px;border-radius:8px;border:2px solid var(--paper)}
+.cta a.primary{background:var(--paper);color:var(--navy)}
+.foot{margin-top:36px;font-size:11px;color:var(--navy-dim);text-align:center;max-width:72ch;margin-inline:auto}
+.foot a{margin:0 6px}
+.toolbar{display:flex;justify-content:center;gap:10px;margin-top:18px}
+.toolbar button{font:inherit;font-size:11px;letter-spacing:1px;text-transform:uppercase;background:none;border:1px solid var(--rule);border-radius:6px;padding:6px 10px;color:var(--navy-dim);cursor:pointer}
+@media print{.actions,.toolbar,.cta .btns{display:none}.cover{background:none}.region{break-inside:avoid-page}body{font-size:12px}.stamp{width:80px;height:80px;padding:14px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="cover">
+  <img class="seal" src="brand/efp-penny-record.png" alt="Every Effin Penny">
+  <div class="issuer">Every Effin Penny · issued by Kosine</div>
+  <h1>Get your passport stamped.</h1>
+  <div class="sub">Every music country owes you a check.</div>
+  <p class="how">Every place below collects money for songs and recordings. A stamp means you are registered there and collecting. Tap <b>Register</b> to go straight to the door. Tap <b>Stamped</b> once you are in. Your passport saves on this device.</p>
+  <div class="tally"><span class="count"><span id="n">0</span> / <span id="total">0</span></span><span class="bar"><i id="bar"></i></span><span>countries stamped</span></div>
+  <div class="toolbar"><button onclick="window.print()">Print my passport</button><button id="reset">Clear stamps</button></div>
+</section>
+
+<div id="regions"></div>
+
+<section class="cta">
+  <h2>Missing stamps are missing money.</h2>
+  <p>Send me your statements. You get back a written list of what to fix first, and a map of every country your songs should be paying you from.</p>
+  <div class="btns">
+    <a class="primary" href="https://buy.stripe.com/8x2dR93Fi83TbJp1URfAc0k" target="_blank" rel="noopener">The Read · $297</a>
+    <a href="https://www.everyeffinpenny.com" target="_blank" rel="noopener">The Audit · Apply</a>
+    <a href="/class">Free class · Tuesdays</a>
+  </div>
+</section>
+
+<p class="foot">Logos belong to their owners and are shown only to point you to where you register. None of these organizations sponsor or endorse Every Effin Penny. Requirements change; each organization's own site is the final word.<br><br><a href="/">kosine.co</a>·<a href="/menu">The Menu</a>·<a href="https://www.everyeffinpenny.com">everyeffinpenny.com</a></p>
+</main>
+
+<script>
+const REGIONS = [
+ {name:"The Song", lede:"The words and the melody. Writers and publishers get paid here. Pick ONE performing rights society: ASCAP, BMI, SESAC or GMR.", list:[
+  {id:"ascap", name:"ASCAP", logo:"ascap.png", url:"https://www.ascap.com/join", pays:"Pays writers and publishers when the song is performed: radio, TV, streaming, live. Join as writer and as publisher.", flag:"Pick one society"},
+  {id:"bmi", name:"BMI", logo:"bmi.png", url:"https://www.bmi.com/join", pays:"Same job as ASCAP: performance royalties for writers and publishers.", flag:"Pick one society"},
+  {id:"sesac", name:"SESAC", logo:"sesac.png", url:"https://www.sesac.com/", pays:"Same job as ASCAP and BMI.", flag:"By invitation"},
+  {id:"gmr", name:"GMR", logo:"gmr.png", url:"https://globalmusicrights.com/", pays:"Global Music Rights. Same job, smaller roster.", flag:"By invitation"},
+  {id:"mlc", name:"The MLC", word:"THE<br>MLC", url:"https://www.themlc.com/", pays:"Collects US streaming mechanicals for the song. Unclaimed money waits here for whoever registers."},
+  {id:"hfa", name:"Harry Fox Agency", logo:"harry-fox.png", url:"https://www.harryfox.com/", pays:"Mechanical licensing and collection for the song."},
+  {id:"mri", name:"Music Reports", logo:"music-reports.svg", url:"https://www.musicreports.com/", pays:"Licenses songs to platforms and pays the publishers. Register your works in its database."},
+  {id:"songtrust", name:"Songtrust", logo:"songtrust.png", url:"https://www.songtrust.com/", pays:"A publishing administrator: registers your songs and collects your song money around the world.", flag:"Optional"},
+  {id:"prs", name:"PRS for Music", logo:"prs.png", url:"https://www.prsformusic.com/", pays:"The UK songwriter society. Most US writers collect UK money through their own society or an admin.", flag:"Abroad"}
+ ]},
+ {name:"The Recording", lede:"The master: the recording itself. Artists, players and owners get paid here.", list:[
+  {id:"soundexchange", name:"SoundExchange", logo:"soundexchange.png", url:"https://www.soundexchange.com/", pays:"Pays artists and master owners when the recording plays on digital radio: SiriusXM, Pandora, webcasts. Register as performer AND as rights owner."},
+  {id:"afmsag", name:"AFM & SAG-AFTRA Fund", logo:"afm-sag-aftra-fund.png", url:"https://www.afmsagaftrafund.org/", pays:"Pays non-featured singers and musicians. Search your name: money may already be waiting."},
+  {id:"ppl", name:"PPL", logo:"ppl.png", url:"https://www.ppluk.com/", pays:"UK: pays performers and master owners when recordings play on UK radio, TV and in public.", flag:"Abroad"},
+  {id:"distro", name:"Your Distributor", logo:"distrokid.png", url:"https://distrokid.com/", pays:"Puts the recording in stores and pays your streaming master money. DistroKid shown; use whoever you release through."},
+  {id:"contentid", name:"YouTube Content ID", logo:"youtube.png", url:"https://support.google.com/youtube/answer/2797370", pays:"Finds your recording in other people's videos and collects the ad money. Usually turned on through your distributor or admin."}
+ ]},
+ {name:"The Paper", lede:"Two copyrights live in every record: the song and the recording.", list:[
+  {id:"copyright", name:"US Copyright Office", logo:"copyright-office.png", url:"https://www.copyright.gov/registration/", pays:"Register both: the song and the sound recording. Registration is what lets you enforce it."}
+ ]},
+ {name:"Your Name", lede:"Credits and profiles. If your name is not on it, nobody knows to pay you.", list:[
+  {id:"spotify", name:"Spotify for Artists", logo:"spotify-for-artists.png", url:"https://artists.spotify.com/", pays:"Claim your profile, check your credits, pitch unreleased songs to the editors."},
+  {id:"apple", name:"Apple Music for Artists", logo:"apple-music-for-artists.png", url:"https://artists.apple.com/", pays:"Claim your profile and see where you are being played."},
+  {id:"jaxsta", name:"Jaxsta", logo:"jaxsta.svg", url:"https://jaxsta.com/", pays:"Official credits database. Make sure your name is on your songs."},
+  {id:"muso", name:"Muso.ai", logo:"muso-ai.png", url:"https://muso.ai/", pays:"Credits and profile for producers, writers and engineers."},
+  {id:"academy", name:"Recording Academy", logo:"recording-academy.svg", url:"https://www.recordingacademy.com/membership", pays:"Membership for working music people: vote, learn, and be counted."}
+ ]},
+ {name:"The Unions", lede:"Protection, pension and health for the people on the record.", list:[
+  {id:"sagaftra", name:"SAG-AFTRA", logo:"sag-aftra.png", url:"https://www.sagaftra.org/", pays:"The union for singers and recording artists."},
+  {id:"afm", name:"AFM", logo:"afm.png", url:"https://www.afm.org/", pays:"The union for musicians: session scale, pension, protections."}
+ ]}
+];
+const KEY="efp-passport-v1";
+let stamped=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"));
+const root=document.getElementById("regions");
+let total=0;
+for(const r of REGIONS){
+  const s=document.createElement("section"); s.className="region";
+  s.innerHTML=`<h2>${r.name}</h2><p class="lede">${r.lede}</p><div class="grid"></div>`;
+  const g=s.querySelector(".grid");
+  for(const c of r.list){
+    total++;
+    const el=document.createElement("article"); el.className="country"; el.dataset.id=c.id;
+    const mark=c.logo?`<img src="logos/${c.logo}" alt="${c.name} logo">`:`<span class="word">${c.word}</span>`;
+    el.innerHTML=`<div class="stamp">${mark}<span class="ink">STAMPED</span></div>
+      <h3>${c.name}</h3>${c.flag?`<div class="flag">${c.flag}</div>`:""}
+      <p class="pays">${c.pays}</p>
+      <div class="actions"><a href="${c.url}" target="_blank" rel="noopener">Register</a><button type="button">Stamped</button></div>`;
+    el.querySelector("button").onclick=()=>{stamped.has(c.id)?stamped.delete(c.id):stamped.add(c.id);save()};
+    g.appendChild(el);
+  }
+  root.appendChild(s);
+}
+function save(){localStorage.setItem(KEY,JSON.stringify([...stamped]));paint()}
+function paint(){
+  document.querySelectorAll(".country").forEach(el=>el.classList.toggle("on",stamped.has(el.dataset.id)));
+  document.getElementById("n").textContent=stamped.size;
+  document.getElementById("total").textContent=total;
+  document.getElementById("bar").style.width=(stamped.size/total*100)+"%";
+}
+document.getElementById("reset").onclick=()=>{stamped.clear();save()};
+paint();
+</script>
+</body>
+</html>
